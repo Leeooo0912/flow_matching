@@ -1,0 +1,21 @@
+reference/
+.env
+kaggle.json
+data/
+checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+# experiment outputs (large, scratch)
+wandb/
+overfit_run*/
+overfit_10_small/
+overfit_10_v2/
+*.pt
+
+# editor / agent dirs
+.claude/
+.ralph/
+.ralphrc
+.pytest_cache/

@@ -1,0 +1,19 @@
+dataset: mnist
+image_size: 32
+in_channels: 1
+
+model:
+  patch_size: 4
+  embed_dim: 256
+  depth: 6
+  num_heads: 4
+
+train:
+  batch_size: 256
+  lr: 1e-4
+  epochs: 100
+  num_workers: 4
+
+sample:
+  num_steps: 100
+  sigma: 0.0
